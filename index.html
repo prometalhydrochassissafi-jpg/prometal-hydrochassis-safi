@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO & Metadata -->
+    <title>بروميتال هيدرو-شاصي آسفي | PROMETAL HYDRO-CHASSIS SAFI</title>
+    <meta name="description" content="بروميتال هيدرو-شاصي آسفي — الرائدون في إصلاح الشاحنات، هيكلة المعدات الثقيلة، تصنيع المقطورات، الأبواب، والنوافذ المعدنية في مدينة آسفي، المغرب.">
+    <meta name="keywords" content="بروميتال, شاصي آسفي, إصلاح شاحنات, هياكل معدنية, أبواب أمان, PROMETAL, Safi, Maroc, camion, structure métallique, réparation">
+    <meta name="author" content="PROMETAL HYDRO-CHASSIS SAFI">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="PROMETAL HYDRO-CHASSIS SAFI | بروميتال هيدرو-شاصي آسفي">
+    <meta property="og:description" content="Spécialistes en réparation de camions, structures métalliques lourdes, portes industrielles et fabrication sur mesure — Safi, Maroc.">
+    <meta property="og:image" content="hero.jpg.jpeg">
+    <meta property="og:locale" content="ar_MA">
+
+    <!-- Fonts: Inter & Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; media-src 'self' https://server11.mp3quran.net https://*.mp3quran.net; connect-src 'self';">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode" data-lang="ar" data-animations="on">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar" role="navigation">
+        <div class="nav-container">
+            <a href="#home" class="nav-brand">
+                <img src="logo.png.jpeg" alt="PROMETAL HYDRO-CHASSIS SAFI Logo" loading="eager">
+                <div class="brand-text">
+                    <span class="brand-title">PROMETAL</span>
+                    <span class="brand-subtitle">HYDRO-CHASSIS SAFI</span>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" data-i18n="nav_home">الرئيسية</a></li>
+                <li><a href="#about" data-i18n="nav_about">من نحن</a></li>
+                <li><a href="#services" data-i18n="nav_services">خدماتنا</a></li>
+                <li><a href="#projects" data-i18n="nav_projects">مشاريعنا</a></li>
+                <li><a href="#gallery" data-i18n="nav_gallery">المعرض</a></li>
+                <li><a href="#whyus" data-i18n="nav_whyus">لماذا نحن</a></li>
+                <li><a href="#faq" data-i18n="nav_faq">الأسئلة</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <button class="settings-btn" id="settings-toggle" aria-label="Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Settings Panel -->
+    <aside id="settings-panel" class="settings-panel">
+        <div class="settings-header">
+            <h3 data-i18n="settings_title">الإعدادات</h3>
+            <button id="close-settings" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="settings-content">
+            <!-- Language -->
+            <div class="setting-group">
+                <label data-i18n="settings_language">اللغة</label>
+                <div class="lang-selector">
+                    <button class="lang-btn active" data-lang="ar">العربية</button>
+                    <button class="lang-btn" data-lang="fr">Français</button>
+                    <button class="lang-btn" data-lang="en">English</button>
+                </div>
+            </div>
+            
+            <!-- Theme -->
+            <div class="setting-group">
+                <label data-i18n="settings_theme">المظهر</label>
+                <div class="toggle-switch">
+                    <span data-i18n="settings_light">فاتح</span>
+                    <label class="switch">
+                        <input type="checkbox" id="theme-toggle" checked>
+                        <span class="slider round"></span>
+                    </label>
+                    <span data-i18n="settings_dark">داكن</span>
+                </div>
+            </div>
+
+            <!-- Animations -->
+            <div class="setting-group">
+                <label data-i18n="settings_animations">التأثيرات الحركية</label>
+                <div class="toggle-switch">
+                    <span data-i18n="settings_off">إيقاف</span>
+                    <label class="switch">
+                        <input type="checkbox" id="anim-toggle" checked>
+                        <span class="slider round"></span>
+                    </label>
+                    <span data-i18n="settings_on">تشغيل</span>
+                </div>
+            </div>
+
+            <!-- Quran Audio Player -->
+            <div class="setting-group quran-group">
+                <label data-i18n="settings_quran">🎧 تشغيل التلاوة (سورة البقرة)</label>
+                <div class="audio-controls">
+                    <button id="quran-play" class="audio-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+                    <button id="quran-pause" class="audio-btn" aria-label="Pause"><i class="fa-solid fa-pause"></i></button>
+                    <button id="quran-stop" class="audio-btn" aria-label="Stop"><i class="fa-solid fa-stop"></i></button>
+                    <button id="quran-mute" class="audio-btn" aria-label="Mute"><i class="fa-solid fa-volume-high" id="mute-icon"></i></button>
+                </div>
+                <input type="range" id="quran-volume" class="volume-slider" min="0" max="1" step="0.01" value="0.15">
+                <div id="quran-status" class="audio-status" data-i18n="audio_stopped">متوقف</div>
+                <!-- Audio Element (Yasser Al Dosari - Al Baqarah) -->
+                <audio id="quran-audio" src="https://server11.mp3quran.net/yasser/002.mp3" preload="none"></audio>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Social Sidebar -->
+    <div class="social-sidebar">
+        <a href="https://www.instagram.com/prometal_hydrochassis_safi?igsh=cHphZHk2bzhjd3R5" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@prometalhydrochassissafi?_r=1&_t=ZS-98kH9FRqi61" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.facebook.com/share/19JRqEhAoN/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.threads.com/@prometal_hydrochassis_safi" target="_blank" rel="noopener noreferrer" aria-label="Threads"><i class="fa-brands fa-threads"></i></a>
+        <a href="https://x.com/PRO_METAL_H_S" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+
+    <!-- MAIN SECTIONS -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg" style="background-image: url('hero.jpg.jpeg');"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge reveal">
+                    <i class="fa-solid fa-location-dot"></i> <span data-i18n="hero_city">آسفي، المغرب</span>
+                </div>
+                <h1 class="hero-title reveal delay-1">
+                    <span class="hero-main">PROMETAL</span>
+                    <span class="hero-sub">HYDRO-CHASSIS SAFI</span>
+                    <span class="hero-ar" data-i18n="hero_ar">بروميتال هيدرو-شاصي آسفي</span>
+                </h1>
+                <p class="hero-desc reveal delay-2" data-i18n="hero_desc">
+                    الرائدون في الهندسة الصناعية — إصلاح الشاحنات، هيكلة المعدات الثقيلة، تصنيع المقطورات، والإنشاءات المعدنية الاحترافية.
+                </p>
+                <div class="hero-actions reveal delay-3">
+                    <a href="https://wa.me/212695142359" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_whatsapp">تواصل عبر واتساب</span>
+                    </a>
+                    <a href="tel:+212781750767" class="btn btn-secondary">
+                        <i class="fa-solid fa-phone"></i> <span data-i18n="btn_call">اتصل بنا</span>
+                    </a>
+                    <a href="https://plus.codes/8QJG+3M7" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-map-location-dot"></i> <span data-i18n="btn_location">الموقع الرسمي</span>
+                    </a>
+                    <a href="#projects" class="btn btn-outline">
+                        <i class="fa-solid fa-images"></i> <span data-i18n="btn_projects">تصفح المشاريع</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <span class="title-tag" data-i18n="about_tag">من نحن</span>
+                    <h2 data-i18n="about_title">خبرة هندسية صناعية متكاملة</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-image-wrapper reveal-left">
+                        <img src="project1.jpg.jpeg" alt="PROMETAL Industrial Facility" class="about-img">
+                        <div class="experience-badge">
+                            <span class="badge-text" data-i18n="badge_quality">جودة احترافية 100%</span>
+                        </div>
+                    </div>
+                    <div class="about-text reveal-right">
+                        <h3 data-i18n="about_subtitle">حلول معدنية وهيكلية متطورة</h3>
+                        <p data-i18n="about_p1">في <strong>بروميتال هيدرو-شاصي آسفي</strong>، نقدم لعملائنا أفضل الحلول الهندسية لتصنيع وإصلاح وصيانة الشاحنات والمعدات الثقيلة.</p>
+                        <p data-i18n="about_p2">نحن نتولى المشاريع الضخمة التي تتطلب دقة متناهية وصلابة لا تضاهى، بدءًا من البوابات الحديدية للشركات، مروراً بالأبواب والنوافذ الأمنية للفلل والمصانع، وصولاً إلى هياكل الشاحنات المعقدة.</p>
+                        <ul class="about-list">
+                            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="about_li1">تصنيع احترافي حسب الرسومات الهندسية</span></li>
+                            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="about_li2">قدرة استيعاب مشاريع وكميات ضخمة</span></li>
+                            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="about_li3">مواد صلبة وأساليب لحام متطورة</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section bg-darker">
+            <div class="container">
+                <div class="section-title reveal">
+                    <span class="title-tag" data-i18n="services_tag">خدماتنا</span>
+                    <h2 data-i18n="services_title">مجموعة متكاملة من الخدمات الصناعية</h2>
+                </div>
+                <div class="services-grid">
+                    
+                    <!-- Service 1 -->
+                    <div class="service-card reveal-up 3d-hover">
+                        <div class="service-img"><img src="project2.jpg.jpeg" alt="Truck Repair" loading="lazy"></div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_1">إصلاح الشاحنات والمقطورات</h3>
+                            <p data-i18n="svc_1_desc">إصلاح وصيانة شاملة لهياكل الشاحنات الثقيلة والمقطورات.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card reveal-up delay-1 3d-hover">
+                        <div class="service-img"><img src="10.jpeg" alt="Heavy Equipment" loading="lazy"></div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_2">إصلاح المعدات الثقيلة</h3>
+                            <p data-i18n="svc_2_desc">ترميم وإصلاح الآليات والمعدات الصناعية والإنشائية.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card reveal-up delay-2 3d-hover">
+                        <div class="service-img"><img src="svc_hydraulic.jpg" alt="Hydraulic Systems" loading="lazy"></div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_3">الأنظمة الهيدروليكية</h3>
+                            <p data-i18n="svc_3_desc">صيانة وتركيب أحدث الأنظمة الهيدروليكية.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card reveal-up 3d-hover">
+                        <div class="service-img"><img src="7.jpeg" alt="Steel Structures" loading="lazy"></div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_4">الهياكل الفولاذية</h3>
+                            <p data-i18n="svc_4_desc">إنشاء وتصنيع هياكل معدنية صلبة ومستودعات.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card reveal-up delay-1 3d-hover">
+                        <div class="service-img"><img src="project3.jpg.jpeg" alt="Industrial Welding" loading="lazy"></div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_5">اللحام الصناعي</h3>
+                            <p data-i18n="svc_5_desc">لحام احترافي متقدم للمعادن الثقيلة والسبائك.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card reveal-up delay-2 3d-hover">
+                        <div class="service-img"><img src="9.jpeg" alt="Trailer Manufacturing" loading="lazy"></div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_6">تصنيع المقطورات</h3>
+                            <p data-i18n="svc_6_desc">تصميم وتصنيع كافة أنواع المقطورات الصناعية.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 7 -->
+                    <div class="service-card reveal-up 3d-hover">
+                        <div class="service-img">
+                            <span class="rep-tag" data-i18n="rep_image">صورة تمثيلية</span>
+                            <img src="svc_doors.jpg" alt="Security Doors" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_7">الأبواب الأمنية والصناعية</h3>
+                            <p data-i18n="svc_7_desc">أبواب أمان صلبة للفلل، المدارس، السجون، والمصانع.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 8 -->
+                    <div class="service-card reveal-up delay-1 3d-hover">
+                        <div class="service-img">
+                            <span class="rep-tag" data-i18n="rep_image">صورة تمثيلية</span>
+                            <img src="svc_windows.jpg" alt="Security Windows" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_8">النوافذ الأمنية والمعدنية</h3>
+                            <p data-i18n="svc_8_desc">شبابيك حماية شديدة المتانة ضد الاختراق.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 9 -->
+                    <div class="service-card reveal-up delay-2 3d-hover">
+                        <div class="service-img">
+                            <span class="rep-tag" data-i18n="rep_image">صورة تمثيلية</span>
+                            <img src="svc_villa_gates.jpg" alt="Villa and Industrial Gates" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3 data-i18n="svc_9">البوابات والأسوار المخصصة</h3>
+                            <p data-i18n="svc_9_desc">بوابات للفلل، المجمعات السكنية، والمناطق الصناعية.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery / Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <span class="title-tag" data-i18n="projects_tag">معرض الأعمال</span>
+                    <h2 data-i18n="projects_title">ملف الإنجازات الاحترافية</h2>
+                </div>
+                
+                <div class="gallery-filters reveal">
+                    <button class="filter-btn active" data-filter="all" data-i18n="filter_all">الكل</button>
+                    <button class="filter-btn" data-filter="trucks" data-i18n="filter_trucks">شاحنات ومعدات</button>
+                    <button class="filter-btn" data-filter="metal" data-i18n="filter_metal">هياكل ولحام</button>
+                    <button class="filter-btn" data-filter="doors" data-i18n="filter_doors">أبواب ونوافذ</button>
+                </div>
+
+                <!-- Note: The gallery-grid must be named 'gallery' to match the navigation link id if desired, 
+                     but we'll keep the section as #projects and the link as #projects, with #gallery scrolling to the same place or slightly lower.
+                     Actually, the nav links have both #projects and #gallery. Let's merge them functionally or give gallery its own id. -->
+                <div id="gallery" class="gallery-grid">
+                    <div class="gallery-item trucks reveal-up" data-src="hero.jpg.jpeg">
+                        <img src="hero.jpg.jpeg" alt="Workshop exterior" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="gallery-item trucks reveal-up" data-src="project2.jpg.jpeg">
+                        <img src="project2.jpg.jpeg" alt="Truck chassis repair" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="gallery-item trucks reveal-up" data-src="10.jpeg">
+                        <img src="10.jpeg" alt="Heavy equipment engineering" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="gallery-item metal reveal-up" data-src="7.jpeg">
+                        <img src="7.jpeg" alt="Steel structures fabrication" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="gallery-item metal reveal-up" data-src="9.jpeg">
+                        <img src="9.jpeg" alt="Trailer manufacturing" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="gallery-item metal reveal-up" data-src="project3.jpg.jpeg">
+                        <img src="project3.jpg.jpeg" alt="Industrial welding" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <!-- Representative Images -->
+                    <div class="gallery-item doors reveal-up" data-src="svc_doors.jpg">
+                        <img src="svc_doors.jpg" alt="Security doors manufacturing" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="gallery-item doors reveal-up" data-src="svc_windows.jpg">
+                        <img src="svc_windows.jpg" alt="Security windows" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="gallery-item doors reveal-up" data-src="svc_villa_gates.jpg">
+                        <img src="svc_villa_gates.jpg" alt="Custom villa gates" loading="lazy">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us & FAQ combined -->
+        <section id="whyus" class="section bg-darker">
+            <div class="container">
+                <div class="split-layout">
+                    <div class="split-content reveal-left">
+                        <span class="title-tag" data-i18n="whyus_tag">لماذا نحن</span>
+                        <h2 data-i18n="whyus_title">معايير هندسية دولية</h2>
+                        <ul class="feature-list">
+                            <li>
+                                <div class="f-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+                                <div class="f-text">
+                                    <h4 data-i18n="f1_title">السلامة والمتانة</h4>
+                                    <p data-i18n="f1_desc">أقوى المواد المستخدمة لتحمل الضغط العالي.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="f-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                                <div class="f-text">
+                                    <h4 data-i18n="f2_title">التسليم السريع للكميات الكبيرة</h4>
+                                    <p data-i18n="f2_desc">قدرة إنتاجية عالية للمشاريع الكبيرة والمقاولات.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="f-icon"><i class="fa-solid fa-ruler-combined"></i></div>
+                                <div class="f-text">
+                                    <h4 data-i18n="f3_title">تصنيع دقيق حسب الرسم</h4>
+                                    <p data-i18n="f3_desc">نتبع التصاميم الهندسية بدقة شديدة.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="split-content reveal-right" id="faq">
+                        <span class="title-tag" data-i18n="faq_tag">الأسئلة الشائعة</span>
+                        <h2 data-i18n="faq_title">استفسارات شائعة</h2>
+                        
+                        <div class="faq-accordion">
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    <span data-i18n="faq1_q">هل تصنعون الأبواب للمشاريع السكنية الكبيرة؟</span>
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer"><p data-i18n="faq1_a">نعم، نحن متخصصون في تصنيع كميات كبيرة من الأبواب والنوابذ والأسوار للعمارات والمدارس والمصانع.</p></div>
+                            </div>
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    <span data-i18n="faq2_q">هل تقدمون خدمات إصلاح الشاحنات بالكامل؟</span>
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer"><p data-i18n="faq2_a">نعم، نقوم بصيانة وإصلاح هياكل الشاحنات الثقيلة والمقطورات وأنظمتها الهيدروليكية بدقة عالية.</p></div>
+                            </div>
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    <span data-i18n="faq3_q">أين يقع مقركم بالضبط؟</span>
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer"><p data-i18n="faq3_a">نقع في طريق حد حرارة، دخلة حي الرمال، الطلعة المؤدية لريب المياه - آسفي، المغرب.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <span class="title-tag" data-i18n="contact_tag">تواصل معنا</span>
+                    <h2 data-i18n="contact_title">نحن هنا لخدمتك</h2>
+                </div>
+
+                <div class="contact-cards reveal-up">
+                    <a href="tel:+212781750767" class="contact-card phone 3d-hover">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <h3>الهاتف</h3>
+                        <p dir="ltr">+212 781 750 767</p>
+                    </a>
+                    
+                    <a href="https://wa.me/212695142359" class="contact-card whatsapp 3d-hover" target="_blank" rel="noopener noreferrer">
+                        <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                        <h3>واتساب</h3>
+                        <p dir="ltr">+212 695 142 359</p>
+                    </a>
+                    
+                    <a href="mailto:prometalhydrochassissafi@gmail.com" class="contact-card email 3d-hover">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <h3>البريد الإلكتروني</h3>
+                        <p>prometalhydrochassissafi@gmail.com</p>
+                    </a>
+                    
+                    <a href="https://plus.codes/8QJG+3M7" class="contact-card map 3d-hover" target="_blank" rel="noopener noreferrer">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <h3>العنوان الرسمي (آسفي)</h3>
+                        <p data-i18n="address_full">طريق حد حرارة، دخلة حي الرمال، الطلعة المؤدية لريب المياه - آسفي، المغرب.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>PROMETAL HYDRO-CHASSIS SAFI</h3>
+                <p data-i18n="footer_desc">التميز في الهندسة الصناعية والإنشاءات المعدنية الثقيلة.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/prometal_hydrochassis_safi?igsh=cHphZHk2bzhjd3R5" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@prometalhydrochassissafi?_r=1&_t=ZS-98kH9FRqi61" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.facebook.com/share/19JRqEhAoN/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.threads.com/@prometal_hydrochassis_safi" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-threads"></i></a>
+                    <a href="https://x.com/PRO_METAL_H_S" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 PROMETAL HYDRO-CHASSIS SAFI. <span data-i18n="footer_rights">جميع الحقوق محفوظة.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close"><i class="fa-solid fa-xmark"></i></button>
+        <img class="lightbox-img" src="" alt="Gallery Image">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
